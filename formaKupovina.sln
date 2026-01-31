@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "formaKupovina", "formaKupovina\formaKupovina.csproj", "{7E8C1D73-843F-45B1-9443-5389315CDAB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E8C1D73-843F-45B1-9443-5389315CDAB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E8C1D73-843F-45B1-9443-5389315CDAB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E8C1D73-843F-45B1-9443-5389315CDAB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E8C1D73-843F-45B1-9443-5389315CDAB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F6FC800-B8A1-4E2E-9C5D-1D39CD68CBE3}
+	EndGlobalSection
+EndGlobal
